@@ -37,6 +37,26 @@ public class MythicMobSpawnListener implements Listener {
             case "Water" -> "§b";
             case "Earth" -> "§2";
             case "Air" -> "§f";
+            case "Lava" -> "§c";
+            case "Space" -> "§5";
+            case "Light" -> "§e";
+            case "Darkness" -> "§8";
+            case "Electric" -> "§e";
+            case "Plasma" -> "§d";
+            case "Ice" -> "§b";
+            case "Metal" -> "§7";
+            case "Crystal" -> "§d";
+            case "Steam" -> "§f";
+            case "Spirit" -> "§3";
+            case "Time" -> "§6";
+            case "Void" -> "§0";
+            case "Toxic" -> "§a";
+            case "Illusion" -> "§5";
+            case "Mind" -> "§9";
+            case "Decay" -> "§2";
+            case "Stone" -> "§8";
+
+
             default -> null;
         };
 

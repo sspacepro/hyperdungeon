@@ -27,7 +27,7 @@ public final class hyperdungeon extends SimplePlugin {
 
         //Loading classes
         LoadEntityElements.getInstance().load();
-        LoadElementBeatsMap.load();
+
 
 
 
