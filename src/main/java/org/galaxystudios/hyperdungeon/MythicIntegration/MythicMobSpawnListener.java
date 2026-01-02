@@ -1,4 +1,4 @@
-package org.galaxystudios.dungeonCreate.MythicIntegration;
+package org.galaxystudios.hyperdungeon.MythicIntegration;
 
 import io.lumine.mythic.api.mobs.MythicMob;
 import io.lumine.mythic.api.skills.placeholders.PlaceholderString;
@@ -8,8 +8,8 @@ import org.bukkit.entity.Entity;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.persistence.PersistentDataType;
-import org.galaxystudios.dungeonCreate.hyperdungeon;
-import org.galaxystudios.dungeonCreate.LoadPlugin.LoadEntityElements;
+import org.galaxystudios.hyperdungeon.hyperdungeon;
+import org.galaxystudios.hyperdungeon.LoadPlugin.LoadEntityElements;
 
 
 import java.util.Map;
@@ -55,7 +55,6 @@ public class MythicMobSpawnListener implements Listener {
             case "Mind" -> "§9";
             case "Decay" -> "§2";
             case "Stone" -> "§8";
-
 
             default -> null;
         };

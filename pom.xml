@@ -9,7 +9,7 @@
     <version>1.0.0-Alpha</version>
     <packaging>jar</packaging>
 
-    <name>dungeoncreate</name>
+    <name>hyperdungeon</name>
 
     <properties>
         <java.version>21</java.version>
@@ -56,7 +56,7 @@
                     <relocations>
                         <relocation>
                             <pattern>org.mineacademy.fo</pattern>
-                            <shadedPattern>org.galaxystudios.dungeonCreate.lib</shadedPattern>
+                            <shadedPattern>org.galaxystudios.hyperdungeon.lib</shadedPattern>
                         </relocation>
                     </relocations>
                 </configuration>

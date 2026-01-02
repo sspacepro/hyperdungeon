@@ -1,23 +1,13 @@
-package org.galaxystudios.dungeonCreate;
+package org.galaxystudios.hyperdungeon;
 
-
-
-
-import org.galaxystudios.dungeonCreate.LoadPlugin.*;
-
-
-import org.galaxystudios.dungeonCreate.MythicIntegration.MythicMobSpawnListener;
+import org.galaxystudios.hyperdungeon.LoadPlugin.*;
+import org.galaxystudios.hyperdungeon.MythicIntegration.MythicMobSpawnListener;
 import org.mineacademy.fo.plugin.SimplePlugin;
-
-
 
 public final class hyperdungeon extends SimplePlugin {
 
     @Override
     public void onPluginStart() {
-
-
-
 
         //Listeners
         getServer().getPluginManager().registerEvents(new MythicMobSpawnListener(), this);

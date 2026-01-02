@@ -1,13 +1,12 @@
-package org.galaxystudios.dungeonCreate.LoadPlugin;
+package org.galaxystudios.hyperdungeon.LoadPlugin;
 
 import lombok.Getter;
-import org.galaxystudios.dungeonCreate.hyperdungeon;
+import org.galaxystudios.hyperdungeon.hyperdungeon;
 import org.yaml.snakeyaml.Yaml;
 
 import java.io.InputStream;
 import java.util.HashMap;
 import java.util.Map;
-
 @Getter
 public class LoadEntityElements {
     @Getter

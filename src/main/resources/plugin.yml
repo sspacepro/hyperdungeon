@@ -1,8 +1,9 @@
-name: dungeonCreate
+name: hyperdungeon
 version: '1.0.0-Alpha'
-main: org.galaxystudios.dungeonCreate.hyperdungeon
+main: org.galaxystudios.hyperdungeon.hyperdungeon
 api-version: '1.21'
 depend: [ MythicMobs ]
+depend: [ hyperitems ]
 
 
 
